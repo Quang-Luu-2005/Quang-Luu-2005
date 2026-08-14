@@ -1,125 +1,139 @@
 <div align="center">
 
-# Hi 👋, I'm Lưu Quang
+# Hi 👋, I'm Lưu Huy Minh Quang
 
-### Computer Science Student | AI • AIoT • Software Engineering
+### Computer Science Student @ HCMUS
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;AI+%26+Machine+Learning;AIoT+%26+Embedded+Systems;Always+learning+something+new..." />
+### AI Engineering • Backend Development • AIoT
+
+<p>
+  <a href="mailto:lhmquang232@clc.fitus.edu.vn">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="<YOUR_LINKEDIN_URL>">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Quang-Luu-2005">
+    <img src="https://img.shields.io/badge/GitHub-Quang--Luu--2005-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+📍 Ho Chi Minh City, Vietnam
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science student
-- 🤖 Interested in **Artificial Intelligence & Machine Learning**
-- 🌐 Building **AIoT and Web systems**
-- ⚙️ Exploring **Embedded Systems, Linux & IoT**
-- 🧠 Currently improving my knowledge of **AI algorithms and software architecture**
-- 🚀 I enjoy turning ideas into real-world projects
+I'm a third-year **Computer Science student at the University of Science – VNUHCM (HCMUS)** with interests in **AI Engineering, Backend Development, and AIoT systems**.
+
+I enjoy turning data, models, and ideas into reliable software — from training computer vision models and building RAG pipelines to developing RESTful APIs and real-time IoT systems.
+
+* 🤖 Interested in **AI / Machine Learning / Computer Vision**
+* ⚙️ Building **Backend APIs & AI-powered applications**
+* 🌐 Exploring **AIoT, Embedded Systems & Real-time systems**
+* 📚 Currently improving my knowledge of **AI Engineering and Software Architecture**
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-#### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,java" />
-</p>
-
-#### Web & Backend
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp" />
 </p>
 
-#### AI / Data
+### AI / Machine Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
 </p>
 
-#### Database & Tools
+`RAG` • `LLM Integration` • `Embeddings` • `Vector Search` • `OCR` • `Image Segmentation`
+
+### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
+</p>
+
+`RESTful API` • `Authentication` • `SSE` • `API Testing`
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+### 🫁 Language-Guided Medical Image Segmentation
 
-### 🤖 AI Search Algorithms
+**Python • PyTorch • OpenCV • Computer Vision**
 
-Implementation and visualization of Artificial Intelligence search algorithms.
+Developed an LViT-style model for lung-lesion segmentation on the **QaTa-COVID19** dataset, combining medical images with clinical text prompts.
 
-**Tech:** Python • AI Algorithms
+* Achieved **84.03% Dice**
+* Achieved **75.62% IoU**
+* Improved the reproduced LViT baseline using only **50% labeled data**
 
-<a href="https://github.com/Quang-Luu-2005/AI_SearchAlgProject">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Quang-Luu-2005&repo=AI_SearchAlgProject&theme=github_dark" />
-</a>
-
-</td>
-
-<td width="50%">
-
-### 🌐 AIoT System
-
-AIoT-oriented system combining software, web technologies and connected devices.
-
-**Tech:** TypeScript • Web • IoT
-
-<a href="https://github.com/Quang-Luu-2005/DKHTM">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Quang-Luu-2005&repo=DKHTM&theme=github_dark" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🧠 ADIVP
-
-Artificial Intelligence / Data-oriented research and experimentation project.
-
-<a href="https://github.com/Quang-Luu-2005/ADIVP">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Quang-Luu-2005&repo=ADIVP&theme=github_dark" />
-</a>
-
-</td>
-
-<td width="50%">
-
-### 📊 VinUniversity Datathon
-
-Data science and machine-learning experiments developed for a Datathon project.
-
-<a href="https://github.com/Quang-Luu-2005/Datathon_VinU">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Quang-Luu-2005&repo=Datathon_VinU&theme=github_dark" />
-</a>
-
-</td>
-</tr>
-</table>
+🔗 [View Repository](https://github.com/Quang-Luu-2005/ADIVP)
 
 ---
 
-## 📊 GitHub Stats
+### 🛡️ Sentinel AIoT Access Monitoring
 
-<div align="center">
+**PostgreSQL • TypeScript • ESP32 • AIoT**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Quang-Luu-2005&show_icons=true&theme=github_dark&hide_border=true" />
+Designed an AIoT access-monitoring system connecting ESP32/ESP32-CAM devices with a web monitoring platform.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Quang-Luu-2005&layout=compact&theme=github_dark&hide_border=true" />
+* Device and access-event management
+* Camera snapshots & security alerts
+* PostgreSQL schema with indexes and constraints
+* Row Level Security & authenticated access
 
-</div>
+🔗 [View Repository](https://github.com/Quang-Luu-2005/DKHTM)
+
+---
+
+### 🌊 FloodRoute HCMC
+
+**Python • FastAPI • AI Search Algorithms**
+
+Flood-aware route planning backend for directed road graphs.
+
+* Uniform Cost Search
+* Weighted A*
+* Held–Karp
+* Nearest Neighbor optimization
+* RESTful API with automated testing
+
+🔗 [View Repository](https://github.com/Quang-Luu-2005/AI_SearchAlgProject)
+
+---
+
+### 📚 Online Learning Platform
+
+**Node.js • Express • MongoDB • EJS**
+
+Developed an online learning platform with role-based functionality for learners, lecturers, administrators, and guests.
+
+* Authentication
+* Course management
+* Search & browsing
+* Lecturer dashboard
+* Administrative features
+* Deployed on Railway and used by real users
 
 ---
 
@@ -127,44 +141,34 @@ Data science and machine-learning experiments developed for a Datathon project.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Quang-Luu-2005&theme=github-dark-blue&hide_border=true" />
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Quang-Luu-2005\&theme=github-dark-blue\&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📫 Contact
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Quang-Luu-2005&theme=github-compact&hide_border=true" />
+<a href="mailto:lhmquang232@clc.fitus.edu.vn">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-</div>
-
----
-
-## 🐍 My Contributions
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Quang-Luu-2005/Quang-Luu-2005/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Connect with me
+<a href="<YOUR_LINKEDIN_URL>">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <a href="https://github.com/Quang-Luu-2005">
-<img src="https://img.shields.io/badge/GitHub-Quang--Luu--2005-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Quang-Luu-2005&style=for-the-badge&color=blue" />
+**Email:** [lhmquang232@clc.fitus.edu.vn](mailto:lhmquang232@clc.fitus.edu.vn)
 
-### ⭐ Code. Learn. Build. Repeat.
+<br>
+
+⭐ **Code • Learn • Build**
 
 </div>
