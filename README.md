@@ -98,16 +98,6 @@ Six-class waste classification on TrashNet. A from-scratch MLP baseline is compa
 
 ---
 
-### 🌊 FloodRoute HCMC
-
-**Python • FastAPI • AI Search Algorithms**
-
-A flood-aware route-planning backend on directed road graphs. It implements Uniform Cost Search, Weighted A*, Held–Karp and Nearest Neighbor, behind a RESTful API with automated tests.
-
-🔗 [View Repository](https://github.com/Quang-Luu-2005/AI_SearchAlgProject)
-
----
-
 ### 🛡️ Sentinel AIoT Access Monitoring
 
 **PostgreSQL • TypeScript • ESP32 • AIoT**
@@ -115,16 +105,6 @@ A flood-aware route-planning backend on directed road graphs. It implements Unif
 ESP32/ESP32-CAM devices connected to a web monitoring platform, with access events, camera snapshots, security alerts, and PostgreSQL row-level security.
 
 🔗 [View Repository](https://github.com/Quang-Luu-2005/DKHTM) · 🌐 [Live Demo](https://quang-luu-2005.github.io/DKHTM/)
-
----
-
-### 📚 Online Learning Platform
-
-**Node.js • Express • MongoDB • EJS**
-
-A role-based learning platform for learners, lecturers, admins and guests, deployed on Railway and used by real users.
-
-🔗 [View Repository](https://github.com/Quang-Luu-2005/Web_Edu_FCO)
 
 ---
 
