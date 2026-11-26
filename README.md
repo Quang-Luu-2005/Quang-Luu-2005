@@ -3,7 +3,7 @@
 # Hi 👋, I'm Lưu Huy Minh Quang
 
 ### Computer Science Student @ HCMUS
-### AI Engineering • Backend Development • AIoT
+### AI Engineering • Computer Vision • LLM / RAG
 
 <p>
   <a href="mailto:lhmquang232@clc.fitus.edu.vn">
@@ -22,52 +22,24 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year **Computer Science student at the University of Science – VNUHCM (HCMUS)** with interests in **AI Engineering, Backend Development, and AIoT systems**.
+I'm a third-year **Computer Science student at HCMUS (VNU-HCM)** focused on **AI engineering**: computer vision models, LLM/RAG systems, and the evaluation that shows whether they actually work.
 
-I enjoy turning data, models, and ideas into reliable software — from training computer vision models and building RAG pipelines to developing RESTful APIs and real-time IoT systems.
-
-- 🤖 Interested in **AI / Machine Learning / Computer Vision**
-- ⚙️ Building **Backend APIs & AI-powered applications**
-- 🌐 Exploring **AIoT, Embedded Systems & Real-time systems**
-- 📚 Currently improving my knowledge of **AI Engineering and Software Architecture**
+- 🧠 **Computer vision:** text-guided medical segmentation (QaTaLViT), CLIPSeg with LoRA and SAM, image classification apps
+- 💬 **LLM / RAG:** retrieval pipelines, OCR for scientific PDFs, self-hosted LLMs on vLLM
+- 📏 **Evaluation first:** fixed protocols, ablations, paired confidence intervals, reproducible Kaggle GPU runs
+- ⚙️ **Shipping:** FastAPI services and small web demos around the models
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,pytorch,opencv,fastapi,postgres,mongodb,git,docker,linux" />
 </p>
 
-### AI / Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-</p>
-
-`RAG` • `LlamaIndex` • `vLLM` • `Hugging Face` • `LoRA` • `RAGAS evaluation` • `Embeddings` • `Vector Search` • `OCR` • `Image Segmentation`
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
-</p>
-
-`RESTful API` • `Authentication` • `SSE` • `API Testing`
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" />
-</p>
+- **AI / ML:** PyTorch · Hugging Face · OpenCV · LoRA · RAG (LlamaIndex, embeddings, vector search) · vLLM · RAGAS · OCR
+- **Backend / data:** FastAPI · Node.js · PostgreSQL · MongoDB · NumPy · pandas
+- **Tools:** Git · Docker · Linux · pytest · Kaggle / Colab GPUs
 
 ---
 
@@ -114,6 +86,18 @@ Reproduced CLIPSeg's text-prompted segmentation, then looked for where accuracy 
 
 ---
 
+### ♻️ WasteLens: Waste Classification App
+
+**Python • PyTorch • OpenCV • Streamlit**
+
+Six-class waste classification on TrashNet. A from-scratch MLP baseline is compared with an MLP ensemble on image descriptors and a fine-tuned MobileNetV3, all served in one web app with webcam and video modes.
+
+- Test accuracy on 377 images: MLP baseline **58.62%** → descriptor ensemble **85.68%** → MobileNetV3 **94.69%**
+
+🔗 [View Repository](https://github.com/Quang-Luu-2005/wastelens) · 🌐 [Live Demo](https://wastelens-eight.vercel.app)
+
+---
+
 ### 🌊 FloodRoute HCMC
 
 **Python • FastAPI • AI Search Algorithms**
@@ -130,7 +114,7 @@ A flood-aware route-planning backend on directed road graphs. It implements Unif
 
 ESP32/ESP32-CAM devices connected to a web monitoring platform, with access events, camera snapshots, security alerts, and PostgreSQL row-level security.
 
-🔗 [View Repository](https://github.com/Quang-Luu-2005/DKHTM)
+🔗 [View Repository](https://github.com/Quang-Luu-2005/DKHTM) · 🌐 [Live Demo](https://quang-luu-2005.github.io/DKHTM/)
 
 ---
 
