@@ -66,7 +66,8 @@ Extended LViT for lung-infection segmentation: clinical text prompts, BiomedBERT
 A RAG assistant over Vietnamese medical books. LLM schema extraction feeds a bge-m3 vector store, an embedding router picks the right knowledge bucket, and a FastAPI web app serves the answers.
 
 - **My part:** the OCR tool (scan/digital PDF detection, table and equation handling, EN→VI scientific translation, Word export with native equations)
-- **My part:** a controlled re-evaluation on Kaggle: one self-hosted vLLM judge for both systems, pinned and hash-checked inputs, sharded jobs, paired bootstrap confidence intervals
+- **My part:** a controlled re-evaluation on Kaggle: one self-hosted Qwen2.5-14B judge on vLLM for both systems, pinned and hash-checked inputs, 4 sharded T4 jobs, paired bootstrap confidence intervals over 120 questions
+- **Finding:** the routed pipeline scored *below* the naive RAG baseline on answer correctness (**−0.10**, 95% CI [−0.16, −0.05]) and answer relevancy (**−0.14**, [−0.21, −0.08]). Like-for-like evaluation showed the gap was real
 
 🔗 [View Repository](https://github.com/Quang-Luu-2005/OCR_PDF)
 
